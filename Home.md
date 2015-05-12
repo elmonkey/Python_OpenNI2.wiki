@@ -1,9 +1,9 @@
 Welcome to the Python4OpenNI2 wiki!
 
 This an example for the official OpenNI2 python wrappers on WINDOWS. It displays the RGB, Depth, and the overlayed RGB-D streams and it requires the following libraries:
-    * OpenNI-Windows-x64-2.2.0.32 <Librariy & Drivers>
-    * NiTE-Windows-x64-2.0.0 <middleware>
-    * Primesense-2.2.0.30 <python bindings>
+* OpenNI-Windows-x64-2.2.0.32 <Librariy & Drivers>
+* NiTE-Windows-x64-2.0.0 <middleware>
+* Primesense-2.2.0.30 <python bindings>
 Library Summary: openNI2.2, NiTE2.0, and pythonbinings2.2.0.30
 
 History:
