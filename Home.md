@@ -21,9 +21,9 @@ History:
 2.    Troubleshooting [initialization](http://stackoverflow.com/questions/24287004/crash-on-nite-initialisation-in-python-program-written-using-primesense2-2-0-30)
 
 Current Features.
-1.    Convert primensense oni -> numpy
-2.    Stream and display depth (press esc to exit)
-3.    Sync and registered depth & rgb streams
+    1. Convert primensense oni -> numpy
+    2. Stream and display depth (press esc to exit)
+    3. Sync and registered depth & rgb streams
 
 NOTE:
 On device streams:  IR and RGB streams do not work together.
