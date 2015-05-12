@@ -11,13 +11,11 @@ History:
 * Revised: 08 May 2015.
 
 1.    Binding Installation.
-* terminal (from terminal):
-        pip install primensense
+* terminal (from terminal): pip install primensense
 * download from [python wrapper](https://pypi.python.org/pypi/primesense/2.2.0.30-5)
-       + on a terminal cd to location where it was downloaded
-       + cd C:\downloads\primensense
+       + On an administrator terminal (i.e., right click "run as administrator").
+       + Go to where the bindings were downloaded (e.g., cd C:\downloads\primensense)
        + python setup.py install
-    
 2.    Troubleshooting [initialization](http://stackoverflow.com/questions/24287004/crash-on-nite-initialisation-in-python-program-written-using-primesense2-2-0-30)
 
 Current Features.
