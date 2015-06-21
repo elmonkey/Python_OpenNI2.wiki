@@ -19,10 +19,10 @@ History:
 * Revised: 20 Jun 2015.
 
 # Contents
-## Installation
+## Installation Instructions
 1.    Windows 7 x64
 2.    Linux Ubuntu 14.04 x64
-3.    OMAP/Linux 12.04 ARM
+3.    OMAP/ARM Linux Ubuntu 12.04 ARM
 
 ## Examples
 * Stream RGB-D
