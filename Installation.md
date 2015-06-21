@@ -52,8 +52,9 @@ If no errors, the compressed installer will be created in "Final" folder (i.e., 
 
 Extract the contents to OpenNI-Linux-Arm-2.2 and rename the folder (helps with multiple installations/versions)
 
-`mv OpenNI-Linux-Arm-2.2 OpenNI2-Arm`
-`cd ~Install/kinect/OpenNI2-Arm`
+`mv ~/Install/kinect/OpenNI-Linux-Arm-2.2 ~/Install/kinect/OpenNI2-Arm`
+
+`cd ~/Install/kinect/OpenNI2-Arm`
 
 ### Install
 
@@ -80,27 +81,32 @@ Extract
 
 `sudo python setup.py install`
 
-## Make python bindings availble (Two methods)
-*Method 1. Create a symbolic link to OpenNI2/Redist/OpenNI2.so or copy the library to /usr/local/lib/
+## Install the Primesense Python bindings and let/direct the system to their location (Two methods)
+* Method 1. Create a symbolic link to OpenNI2/Redist/OpenNI2.so or copy the library to /usr/local/lib/
+
 `sudo cp ~/Install/kinect/OpenNI2-Arm/libOpenNI2.so /usr/local/lib # repeat for libNiTE2.so if available`
+
 `sudo ldconfig`
 
-*Method 2. For mulitple Openni installations direct the code to the correct version (see examples) by giving it the path to the library.
+* Method 2. For mulitple OpenNI installations. Direct the code to library location. For example.
+
 `python`
-`openni2.initialize('~/Install/kinect/OpenNI2-Arm/Redist/') `
+`>> ...`
+
+`>> openni2.initialize("~/Install/kinect/OpenNI2-Arm/Redist/") `
 
 # TEST
 `python`
 
-`from primesense import openni2`
+`>> from primesense import openni2`
 
-`openni2.initialize('~/Install/kinect/OpenNI2-Arm/Redist/') `
+`>> openni2.initialize("~/Install/kinect/OpenNI2-Arm/Redist/") `
 
 ## Check that openni2 was properly initialized`
-`if (openni2.is_initialized()):`
+`>>if (openni2.is_initialized()):`
 
-    `print "OpenNI2 initialized"`
+`>>    print "OpenNI2 initialized"`
 
-`else:`
+`>>else:`
 
-    `raise ValueError("OpenNI2 failed to initialize!!")`
+`>>    raise ValueError("OpenNI2 failed to initialize!!")`
