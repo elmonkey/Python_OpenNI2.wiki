@@ -111,7 +111,7 @@ Install
 `sudo ./install.sh`
 
 
-## Install Python bindings "primesense 2.2.0.30-5" Linux Ubuntu 12.04 OMAP/ARM and Ubuntu 14.04 x64 (Two options)
+## Install Python bindings Linux Ubuntu 12.04 OMAP/ARM and Ubuntu 14.04 x64 (Two options)
 
 * Option 1. via pip -- not preferred
 
