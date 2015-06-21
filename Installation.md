@@ -98,14 +98,14 @@ Test the bindings using the the openni2 methods initialize and is_initialize
 
 `python`
 
-`from primesense import openni2`
+`>>from primesense import openni2`
 
-`openni2.initialize(root+"/Install/kinect/OpenNI2-Arm/Redist/")`
+`>>openni2.initialize(root+"/Install/kinect/OpenNI2-Arm/Redist/")`
 
-`if (openni2.is_initialized()):`
+`>>if (openni2.is_initialized()):`
 
-`print "OpenNI2 initialized"`
+`>>    print "OpenNI2 initialized"`
 
-`else:`
+`>>else:`
 
-`raise ValueError("OpenNI2 failed to initialize!!")`
+`>>    raise ValueError("OpenNI2 failed to initialize!!")`
