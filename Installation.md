@@ -1,6 +1,6 @@
 # OMAP/ARM PandaBoard ES
 
-Dependencies:
+Dependencies
 
 * OpenNI
 
@@ -9,7 +9,7 @@ Dependencies:
 `sudo apt-get install doxygen graphviz default-jdk freeglut3-dev`
 
 
-* Python Environment
+Python Environment
 
 `sudo apt-get -y install python-dev python-numpy `
 
@@ -19,23 +19,20 @@ Dependencies:
 
 `sudo apt-get -y install libboost-python-dev`
 
-* Compile and Install OpenNI2
-    Open a terminal (ctrl+alt+t)
-
-NOTE: root or ~ are used to represent home/yourname/
+Compile and Install OpenNI2. Open a terminal (ctrl+alt+t)
+NOTE: root and ~ are used to represent home/yourname/
 
 `mkdir Install/kinect`
 
 `cd Install/kinect`
 
-### Clone from occipital github
+Clone from occipital github
 
 `git clone https://github.com/occipital/OpenNI2`
 
 `cd OpenNI2`
 
-### Compile
-Remove the floating point operation flag
+Compile. Remove the floating point operation flag
 
 `gedit ThirdParty/PSCommon/BuildSystem/Platform.ARM`
 
@@ -43,7 +40,8 @@ Remove/delete "-mfloat-abi=softfp" (save & close)
 
 `PLATFORM=Arm make # This steps took about 20 minutes`
 
-### Create ARM installer
+Create ARM installer
+
 `cd Packing/`
 
 `python ReleaseVersion.py Arm`
@@ -58,11 +56,12 @@ Extract the contents to OpenNI-Linux-Arm-2.2 and rename the folder (helps with m
 
 `cd ~/Install/kinect/OpenNI2-Arm`
 
-### Install
+Install
 
 `sudo ./install.sh`
 
-## Install Python bindings "primesense 2.2.0.30-5" (Two options)
+Install Python bindings "primesense 2.2.0.30-5" (Two options)
+
 * Option 1. via pip -- not preferred
 
 `pip install primensense`
@@ -83,7 +82,8 @@ Extract
 
 `sudo python setup.py install`
 
-### Direct the system to the location of libOpenNI2.so (Two methods)
+Direct the system to the location of libOpenNI2.so (Two methods)
+
 * Method 1. Create a symbolic link to OpenNI2/Redist/OpenNI2.so or copy the library to /usr/local/lib/
 
 `sudo cp root/Install/kinect/OpenNI2-Arm/libOpenNI2.so /usr/local/lib # repeat for libNiTE2.so if available`
@@ -94,9 +94,8 @@ Extract
 
 `openni2.initialize(root+"/Install/kinect/OpenNI2-Arm/Redist/")`
 
-## Test
 Test the bindings using the the openni2 methods initialize and is_initialize
-### Verify installation
+
 `python`
 
 `from primesense import openni2`
@@ -105,8 +104,8 @@ Test the bindings using the the openni2 methods initialize and is_initialize
 
 `if (openni2.is_initialized()):`
 
-<tab>`print "OpenNI2 initialized"`
+`print "OpenNI2 initialized"`
 
 `else:`
 
-<tab>`raise ValueError("OpenNI2 failed to initialize!!")`
+`raise ValueError("OpenNI2 failed to initialize!!")`
