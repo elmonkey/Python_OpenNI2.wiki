@@ -111,7 +111,7 @@ Install
 `sudo ./install.sh`
 
 
-## Install Python bindings Linux Ubuntu 12.04 OMAP/ARM and Ubuntu 14.04 x64 (Two options)
+## Install Python bindings in Ubuntu 12.04 OMAP/ARM and Ubuntu 14.04 x64
 
 * Option 1. via pip -- not preferred
 
