@@ -1,6 +1,7 @@
 ## Dependencies (Windows use wheels)
 
 * OpenNI
+
 `sudo apt-get install libudev-dev libusb-1.0.0-dev`
 
 `sudo apt-get install gcc-multilib git-core build-essential`
