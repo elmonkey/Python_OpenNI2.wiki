@@ -146,7 +146,7 @@ Direct the system to the location of libOpenNI2.so (Two methods)
 `openni2.initialize(root+"/Install/kinect/OpenNI2-Arm/Redist/")`
 
 
-## Test the bindings using the the openni2 methods initialize and is_initialize
+## Test the setup using the initialize and is_initialize methods
 
 `python`
 
