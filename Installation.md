@@ -20,7 +20,9 @@
 `sudo apt-get -y install libboost-python-dev`
 
 ## Compile and Install OpenNI2
-Open a terminal (ctrl+alt+t) and assume that root or ~ indicate home/yourname/
+Open a terminal (ctrl+alt+t). 
+
+NOTE: root or ~ are used to represent home/yourname/
 
 `mkdir Install/kinect`
 
@@ -81,14 +83,16 @@ Extract
 
 `sudo python setup.py install`
 
-## Install the Primesense Python bindings and let/direct the system to their location (Two methods)
+### Direct the system to the location of libOpenNI2.so (Two methods)
 * Method 1. Create a symbolic link to OpenNI2/Redist/OpenNI2.so or copy the library to /usr/local/lib/
 
 `sudo cp root/Install/kinect/OpenNI2-Arm/libOpenNI2.so /usr/local/lib # repeat for libNiTE2.so if available`
 
 `sudo ldconfig`
 
-* Method 2. For mulitple OpenNI installations. Direct the code to library location. For example.
+* Method 2. For mulitple OpenNI installations. Direct the code to library location using:
+
+`openni2.initialize(root+"/Install/kinect/OpenNI2-Arm/Redist/")`
 
 ## Test
 Test the bindings using the the openni2 methods initialize and is_initialize
@@ -97,7 +101,7 @@ Test the bindings using the the openni2 methods initialize and is_initialize
 
 `from primesense import openni2`
 
-`openni2.initialize(root+"/Install/kinect/OpenNI2-Arm/Redist/") `
+`openni2.initialize(root+"/Install/kinect/OpenNI2-Arm/Redist/")`
 
 `if (openni2.is_initialized()):`
 
